@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>전종현 | 프로필</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans KR"', 'Pretendard', 'system-ui', 'sans-serif'],
+                        display: ['"Poppins"', '"Noto Sans KR"', 'sans-serif']
+                    },
+                    animation: {
+                        'blob': 'blob 7s infinite',
+                        'fadeIn': 'fadeIn 0.8s ease-in-out',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%, 100%': { transform: 'translate(0, 0) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="fixed w-full top-0 z-50 transition-all duration-300 bg-white bg-opacity-90 backdrop-blur-md shadow-sm" id="navbar">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#home" class="text-2xl font-bold bg-gradient-to-r from-emerald-500 to-teal-500 bg-clip-text text-transparent">
+                    내딛다
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex gap-3">
+                    <a href="#about" class="px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">소개</a>
+                    <a href="#skills" class="px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">기술</a>
+                    <a href="#projects" class="px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">프로젝트</a>
+                    <a href="#contact" class="px-4 py-2 rounded-full bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">연락처</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden flex flex-col gap-1 focus:outline-none">
+                    <span class="w-6 h-0.5 bg-gray-900 transition-all"></span>
+                    <span class="w-6 h-0.5 bg-gray-900 transition-all"></span>
+                    <span class="w-6 h-0.5 bg-gray-900 transition-all"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden border-t border-gray-200 py-4">
+                <a href="#about" class="block px-4 py-3 mb-2 rounded-lg bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">소개</a>
+                <a href="#skills" class="block px-4 py-3 mb-2 rounded-lg bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">기술</a>
+                <a href="#projects" class="block px-4 py-3 mb-2 rounded-lg bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">프로젝트</a>
+                <a href="#contact" class="block px-4 py-3 mb-2 rounded-lg bg-emerald-50 text-emerald-700 font-semibold hover:bg-emerald-500 hover:text-white transition-all duration-300">연락처</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- Animated Background Blobs -->
+        <div class="absolute top-32 -left-60 w-96 h-96 bg-emerald-100 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+        <div class="absolute top-20 -right-60 w-96 h-96 bg-teal-100 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+        <div class="absolute bottom-0 left-1/3 w-80 h-80 bg-emerald-50 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-blob animation-delay-4000"></div>
+
+        <div class="relative z-10 px-4 sm:px-6 max-w-6xl w-full mx-auto animate-fadeIn">
+            <!-- Two-Column Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left Column: Text -->
+                <div>
+                    <!-- Small Label -->
+                    <div class="mb-6 flex items-center gap-2">
+                        <span class="text-sm font-medium text-emerald-600 tracking-wider">체육학 전공 · 대학생</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <h1 class="text-6xl sm:text-7xl lg:text-8xl font-bold font-display mb-4 bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent leading-tight">
+                        전종현
+                    </h1>
+
+                    <!-- Subheading with Em-dash -->
+                    <p class="text-lg text-gray-500 italic mb-6">
+                        — 체육학을 전공하는 대학생입니다
+                    </p>
+
+                    <!-- Main Description -->
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed max-w-lg">
+                        2026년 3월에 군 전역을 마치고 새로운 도전을 준비 중이며,<br>
+                        블로그 '내딛다'를 운영하면서 꾸준히 성장하고 있습니다.<br>
+                        <br>
+                        30살 이전 100억 자산 달성이라는 명확한 목표를 가지고 매일 나아가고 있습니다.
+                    </p>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                        <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300">
+                            연락하기
+                        </a>
+                        <a href="#projects" class="px-8 py-4 border-2 border-emerald-500 text-emerald-600 rounded-lg font-semibold hover:bg-emerald-50 hover:scale-105 transition-all duration-300">
+                            프로젝트 보기
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Photo Card -->
+                <div class="relative h-full flex items-center justify-center">
+                    <!-- Subtle Blob behind photo -->
+                    <div class="absolute -bottom-12 -right-12 w-80 h-80 bg-emerald-100 rounded-full mix-blend-multiply filter blur-3xl opacity-15 animate-blob"></div>
+
+                    <!-- Photo Card -->
+                    <div class="relative z-10 w-full max-w-lg rounded-3xl overflow-hidden shadow-[0_40px_80px_-20px_rgba(16,185,129,0.25)] shadow-2xl">
+                        <img
+                            src="https://i.pravatar.cc/600?img=random"
+                            alt="전종현"
+                            class="w-full h-96 object-cover grayscale hover:grayscale-0 transition-all duration-300"
+                        />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-8 right-8 text-sm text-gray-400 animate-pulse">
+            <p>Scroll down ↓</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-emerald-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl sm:text-5xl font-bold text-center mb-16 text-gray-900">
+                <span class="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">소개</span>
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 animate-fadeIn">
+                    <div class="text-4xl mb-4">🎓</div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">전공</h3>
+                    <p class="text-gray-600">체육학 전공 대학생으로, 신체 활동과 건강한 생활에 관심을 가지고 있습니다.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 animate-fadeIn" style="animation-delay: 0.1s;">
+                    <div class="text-4xl mb-4">🎯</div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">목표</h3>
+                    <p class="text-gray-600">30살 이전 100억 자산 달성을 명확한 목표로 매일 노력하고 있습니다.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-white shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 animate-fadeIn" style="animation-delay: 0.2s;">
+                    <div class="text-4xl mb-4">📝</div>
+                    <h3 class="text-xl font-bold mb-3 text-gray-900">블로그</h3>
+                    <p class="text-gray-600">'내딛다'라는 블로그를 운영하며 일상의 성장과 배움을 기록하고 있습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl sm:text-5xl font-bold text-center mb-16 text-gray-900">
+                <span class="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">기술 스택</span>
+            </h2>
+
+            <div class="grid sm:grid-cols-3 gap-8">
+                <div class="p-8 rounded-2xl bg-gradient-to-br from-orange-50 to-orange-100 border-2 border-orange-200 hover:scale-105 transition-all duration-300 text-center animate-fadeIn">
+                    <div class="text-6xl mb-4">🔶</div>
+                    <h3 class="text-2xl font-bold mb-2 text-orange-700">HTML</h3>
+                    <p class="text-orange-600">웹 페이지의 구조와 콘텐츠를 만드는 마크업 언어</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-blue-100 border-2 border-blue-200 hover:scale-105 transition-all duration-300 text-center animate-fadeIn" style="animation-delay: 0.1s;">
+                    <div class="text-6xl mb-4">🎨</div>
+                    <h3 class="text-2xl font-bold mb-2 text-blue-700">CSS</h3>
+                    <p class="text-blue-600">웹 페이지의 스타일링과 레이아웃을 담당하는 언어</p>
+                </div>
+
+                <div class="p-8 rounded-2xl bg-gradient-to-br from-yellow-50 to-yellow-100 border-2 border-yellow-200 hover:scale-105 transition-all duration-300 text-center animate-fadeIn" style="animation-delay: 0.2s;">
+                    <div class="text-6xl mb-4">⚡</div>
+                    <h3 class="text-2xl font-bold mb-2 text-yellow-700">JavaScript</h3>
+                    <p class="text-yellow-600">웹 페이지에 상호작용성과 동적 기능을 추가</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-white to-teal-50">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl sm:text-5xl font-bold text-center mb-16 text-gray-900">
+                <span class="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">포트폴리오</span>
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="rounded-2xl overflow-hidden bg-white shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 animate-fadeIn">
+                    <div class="h-48 bg-gradient-to-br from-emerald-400 to-teal-500 flex items-center justify-center text-6xl">
+                        🌐
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">포트폴리오 웹사이트</h3>
+                        <p class="text-gray-600 mb-4">개인 프로필을 소개하는 반응형 웹사이트로, HTML/CSS/JavaScript를 활용해 제작했습니다.</p>
+                        <a href="#" class="text-emerald-600 font-semibold hover:text-teal-600 transition">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="rounded-2xl overflow-hidden bg-white shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 animate-fadeIn" style="animation-delay: 0.1s;">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-emerald-500 flex items-center justify-center text-6xl">
+                        📚
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">학습 자료 정리</h3>
+                        <p class="text-gray-600 mb-4">체육학 전공 과목들의 학습 내용을 정리하고 공유하는 인터랙티브한 웹 애플리케이션입니다.</p>
+                        <a href="#" class="text-emerald-600 font-semibold hover:text-teal-600 transition">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="rounded-2xl overflow-hidden bg-white shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 animate-fadeIn" style="animation-delay: 0.2s;">
+                    <div class="h-48 bg-gradient-to-br from-teal-400 to-cyan-500 flex items-center justify-center text-6xl">
+                        🎯
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-gray-900">목표 추적 앱</h3>
+                        <p class="text-gray-600 mb-4">개인의 목표 달성을 추적하고 관리하는 웹 기반 애플리케이션으로, 진행 상황을 시각화합니다.</p>
+                        <a href="#" class="text-emerald-600 font-semibold hover:text-teal-600 transition">자세히 보기 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl sm:text-5xl font-bold mb-8 text-gray-900">
+                <span class="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">연락하기</span>
+            </h2>
+
+            <p class="text-lg text-gray-600 mb-8">
+                무엇을 도와드릴까요? 편하게 연락주세요!
+            </p>
+
+            <div class="bg-gradient-to-br from-emerald-50 to-teal-50 rounded-2xl p-10 border-2 border-emerald-200 mb-8">
+                <p class="text-2xl font-bold text-gray-900 mb-4">이메일</p>
+                <p class="text-3xl font-bold bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent mb-6">
+                    lucky6143@naver.com
+                </p>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="mailto:lucky6143@naver.com" class="px-8 py-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-lg font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300">
+                        ✉️ 이메일 보내기
+                    </a>
+                    <button id="copy-email" class="px-8 py-3 border-2 border-emerald-500 text-emerald-600 rounded-lg font-semibold hover:bg-emerald-50 hover:scale-105 transition-all duration-300">
+                        📋 이메일 복사
+                    </button>
+                </div>
+            </div>
+
+            <p class="text-sm text-gray-500">
+                빠르게 답변 드리겠습니다! 📬
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto text-center">
+            <p class="mb-2">
+                <span class="font-bold text-lg">전종현</span> © 2024
+            </p>
+            <p class="text-gray-400 text-sm">
+                HTML, CSS, JavaScript로 제작되었습니다 ✨
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
